@@ -1,0 +1,14 @@
+/*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/projects/
+!/delivery/
+**/artifacts/
+**/data/
+**/build/
+**/.idea/
+**/.gradle/
+**/.kotlin/
+local.properties
+*.iml
