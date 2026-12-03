@@ -1,0 +1,18 @@
+{
+  "Task1_TextMirror": {
+    "archive_bytes": 856669,
+    "sha256": "7b10b2cbd6e437399f59c3dad08c1e97eb215757cc24777d9eb4f1f8ec05a5d1"
+  },
+  "Task2_Calculator": {
+    "archive_bytes": 863471,
+    "sha256": "11b968308158e8837fcb062944c5e3c98028a0c3152ce89f68df977fa1ef987a"
+  },
+  "Task3_Accounts": {
+    "archive_bytes": 27509509,
+    "sha256": "26f1bf5ef6d71d5d945a846c2326848e09ea0546a0016f4f4387d90df164974f"
+  },
+  "Task4_BookLibrary": {
+    "archive_bytes": 27519168,
+    "sha256": "03e0211451b419606f9d40123d2742a4affaed83177f49b35c2516bb401e675d"
+  }
+}
